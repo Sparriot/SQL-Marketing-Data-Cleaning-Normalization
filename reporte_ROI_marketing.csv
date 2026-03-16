@@ -1,0 +1,30 @@
+channel_name,region,"ROUND(AVG((m.clv - m.ad_spend) / m.ad_spend), 2)"
+Affiliate,North,1811.12
+TV,North,1564.08
+Search,North,1492.6
+Email,North,1379.44
+"Social Media",North,1154.4
+Influencer,North,1069.85
+Influencer,East,584.08
+"Social Media",South,516.81
+"Social Media",West,411.79
+Search,South,231.42
+Search,West,213.57
+TV,East,208.48
+Search,East,205.93
+Affiliate,West,181.58
+"Social Media",East,170.1
+Influencer,Central,149.03
+Email,East,135.54
+"Social Media",Central,115.19
+Affiliate,East,105.4
+Email,West,98.66
+TV,Central,81.5
+Search,Central,71.49
+Influencer,West,65.72
+TV,West,62.43
+TV,South,55.31
+Email,Central,47.16
+Email,South,6.4
+Affiliate,Central,6.26
+channel,Unknown,
